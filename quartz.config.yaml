@@ -1,6 +1,6 @@
-# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+﻿# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Hyp-ns Blog
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -293,3 +293,4 @@ layout:
         right: []
     canvas: {}
     bases: {}
+
