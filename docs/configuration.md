@@ -4,7 +4,7 @@ title: Configuration
 
 Quartz is meant to be extremely configurable, even if you don't know any coding. Most of the configuration you should need can be done by just editing `quartz.config.yaml`.
 
-> [!tip]
+> [!warning]
 > If you edit `quartz.config.yaml` using a text-editor with YAML language support like VSCode, it will warn you when you've made an error in your configuration, helping you avoid configuration mistakes!
 
 The configuration of Quartz can be broken down into three parts:
@@ -12,7 +12,7 @@ The configuration of Quartz can be broken down into three parts:
 ```yaml title="quartz.config.yaml"
 configuration:
   pageTitle: "My Site"
-  # ... general configuration
+  # ... general configuration 
 plugins:
   - source: "@quartz-community/explorer"
     enabled: true
